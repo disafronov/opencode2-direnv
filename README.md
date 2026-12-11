@@ -223,4 +223,3 @@ The prompt hook (`ctx.session.hook("prompt")`) is the authorization entry point.
 MCP recovery uses the transform plus two-reload procedure described above.
 
 <!-- refactor: deps -->
-
